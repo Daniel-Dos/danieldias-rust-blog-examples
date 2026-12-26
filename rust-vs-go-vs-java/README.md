@@ -32,7 +32,9 @@ O programa:
 |---|---|
 | Go | 1.27 |
 | Java + Maven | JDK 26 + Maven 3.9 |
-| Rust + Cargo | Rust 1.101 |
+| Rust + Cargo | Rust estável instalado (`rustc`/`cargo` do `PATH`) |
+
+Os exemplos não fixam versão em `rust-toolchain.toml` e usam a toolchain Rust estável já instalada na máquina.
 
 Para o Java, aponte o `JAVA_HOME` para o JDK 26 antes de rodar o Maven:
 
