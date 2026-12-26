@@ -1,0 +1,12 @@
+id,cliente,valor_centavos,pago,forma_pagamento
+1,Ana,12990,true,pix:ana@example.com
+2,Bruno,4590,false,cartao:4242
+3,Carla,8990,true,cartao:1234
+4,Diego,15000,true,pix:diego@example.com
+5,Elisa,2500,false,boleto:341910000
+6,Felipe,7300,true,boleto:341910001
+7,Gabi,10000,true,pix:gabi@example.com
+8,Hugo,-100,true,pix:hugo@example.com
+9,Iris,abc,true,pix:iris@example.com
+10,Joao,5000,true,dinheiro
+11,Lia,6400,true,pix:lia@example.com
